@@ -21,6 +21,31 @@ class Solution:
         dfs(root)
         return res
     
+    def inorderMorisTraversal(self, root: TreeNode | None) -> list[int]:
+        res = []
+        curr = root
+        
+        while curr:
+            if curr.left is None:
+                res.append(curr.val)
+                curr = curr.right
+            else:
+                pred = curr.left
+                while pred.right and pred.right is not curr:
+                    pred = pred.right
+                    
+                if pred.right is None:
+                    pred.right = curr
+                    curr = curr.left
+                else:
+                    pred.right = None
+                    res.append(curr.val)
+                    curr = curr.right
+        return res
+                    
+                    
+        
+    
 def build_tree(values: list[int | None]) -> TreeNode | None:
     if not values or values[0] is None:
         return None
@@ -46,9 +71,9 @@ def build_tree(values: list[int | None]) -> TreeNode | None:
 
 
 def main() -> None:
-    values = [1,None,2,3]
+    values = [1,2,3,4,5,None,8,None,None,6,7,9]
     root = build_tree(values)
-    print(Solution().inorderTraversal(root))
+    print("Expected - ", [4,2,6,5,7,1,3,9,8],"\nRecursive - ", Solution().inorderTraversal(root), "\nMorris - ", Solution().inorderMorisTraversal(root))
 
 
 if __name__ == "__main__":
