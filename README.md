@@ -4,7 +4,7 @@
 
 ### 🏆 One repo, every language — sharpen your problem-solving skills! 🧠
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HackerRank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white) ![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-gray?style=for-the-badge&logo=geeksforgeeks&logoColor=35914c) ![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HackerRank](https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white) ![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-gray?style=for-the-badge&logo=geeksforgeeks&logoColor=35914c) ![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?style=for-the-badge&logo=LeetCode&logoColor=black)
 
 ![GitHub contributors](https://img.shields.io/github/contributors/chaudharypraveen98/Competitive-Programming?style=flat-square) ![GitHub issues](https://img.shields.io/github/issues/chaudharypraveen98/Competitive-Programming?style=flat-square) ![GitHub pull requests](https://img.shields.io/github/issues-pr/chaudharypraveen98/Competitive-Programming?style=flat-square) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)
 
@@ -26,11 +26,11 @@
 
 ## 🎯 About the Repository
 
-Welcome to **Competitive Programming**! 🚀 This repository is a growing collection of solutions to problems from platforms like **HackerRank**, **LeetCode**, **GeeksForGeeks** and more — written in multiple programming languages including **Python**, **Java**, **C**, **C++**, **Go**, and **Rust**.
+Welcome to **Competitive Programming**! 🚀 This repository is a growing collection of solutions to problems from platforms like **HackerRank**, **LeetCode**, **GeeksForGeeks** and more — with language folders for **Python**, **Java**, **C**, **C++**, and **JavaScript**.
 
 Whether you are preparing for coding interviews 💼, learning a new language 🌱, or just love solving problems 🔥 — this is the place for you!
 
-> 🗣️ Want this repo to include problems in **Go**, **Rust**, or **beginner-friendly challenges**? Check out the [Request a New Feature](#-request-a-new-feature) section!
+> 🗣️ Want dedicated sections for **Go**, **Rust**, or beginner-friendly challenges? Check out the [Request a New Feature](#-request-a-new-feature) section!
 
 ---
 
@@ -40,15 +40,17 @@ Solutions are organized by platform or language. Here's how the repository is la
 
 ```text
 Competitive-Programming/
-├── C/                    # C solutions (HackerRank & more)
-├── C++/                  # C++ solutions (HackerRank & more)
-├── Java/                 # Java solutions (HackerRank & more)
-├── Python/               # Python solutions (HackerRank, MLH & more)
-├── Leetcode/             # Solutions organized by LeetCode problem number
-├── GeeksForGeeks/        # GeeksForGeeks problem solutions
-├── Neetcode/             # NeetCode roadmap solutions
-├── Interview Question/   # Common interview questions
-└── InterviewKit-HackerRank/ # HackerRank interview preparation kit
+├── C/                      # C solutions
+├── C++/                    # C++ solutions
+├── Common Problems/        # Solutions grouped by algorithm or topic
+├── GeeksForGeeks/          # GeeksForGeeks solutions
+├── Interview Question/     # Common interview questions
+├── InterviewKit-HackerRank/ # HackerRank interview preparation kit
+├── Java/                   # Java solutions
+├── JavaScript/             # JavaScript solutions
+├── Leetcode/               # LeetCode solutions
+├── Neetcode/               # NeetCode roadmap solutions
+└── Python/                 # Python solutions
 ```
 
 ---
@@ -59,29 +61,31 @@ Thanks for your interest in contributing! 🎉 Follow the steps below to submit 
 
 ### 1️⃣ Fork and Clone the Repository
 
-First, **fork** the repository, and **star** it if you like ⭐. To contribute, create a local copy of the repository by running the following command in your terminal:
+First, **fork** the repository, and **star** it if you like ⭐. Clone your fork:
 
 ```bash
-git clone https://github.com/<your-username>/Competitive-Programming
-```
-
-Ensure to replace `your-username` with your GitHub username. You must **fork** the repository before cloning it.
-
-### 2️⃣ Create a New Branch
-
-Once cloned, navigate to the repository directory:
-
-```bash
+git clone https://github.com/<your-username>/Competitive-Programming.git
 cd Competitive-Programming
 ```
 
-Now, create a new branch to make your changes. Name the branch after your username:
+Replace `<your-username>` with your GitHub username. You must **fork** the repository before cloning it.
+
+### 2️⃣ Add the Upstream Remote and Create a Branch
+
+Add the original repository as `upstream` so you can sync your fork later:
 
 ```bash
-git checkout -b <your-branch-name>
+git remote add upstream https://github.com/chaudharypraveen98/Competitive-Programming.git
+git remote -v
 ```
 
-Replace `your-branch-name` with your desired branch name, preferably your username, to avoid conflicts.
+Create a branch for your contribution:
+
+```bash
+git switch -c <your-branch-name>
+```
+
+Choose a short, descriptive branch name, such as `add-two-sum-solution`.
 
 ### 3️⃣ Add Your Solution ✍️
 
@@ -93,40 +97,34 @@ Add your solution in any programming language. Be sure to:
 
 ### 4️⃣ Commit and Push Your Changes 📤
 
-After making changes, sync them to the repository. Start by adding all changes:
+Stage only the files for your contribution:
 
 ```bash
-git add .
+git add path/to/your/solution
 ```
 
-Now, commit your changes with a descriptive message:
+Commit with a descriptive message:
 
 ```bash
-git commit -m "ADD YOUR MESSAGE HERE (E.g., SOLVED HACKERRANK PROBLEM)"
+git commit -m "Add LeetCode Two Sum solution"
 ```
 
-Commit messages should describe where the problem was solved, like **"FROM HACKERRANK"** or **"FROM LEETCODE"**. Use all caps for platform names.
-
-Next, push your changes to your branch:
+Push your branch to your fork:
 
 ```bash
-git push --set-upstream origin <your-branch-name>
-```
-
-Then, add the upstream remote repository:
-
-```bash
-git remote add upstream https://github.com/chaudharypraveen98/Competitive-Programming
+git push -u origin <your-branch-name>
 ```
 
 ### 5️⃣ Keep Your Repository in Sync 🔄
 
-Periodically, sync your fork with the upstream repository to stay updated:
+The default branch for this repository is `master`. Fetch upstream changes and merge them into your fork and contribution branch:
 
 ```bash
 git fetch upstream
-git checkout master
+git switch master
 git merge upstream/master
+git switch <your-branch-name>
+git merge master
 ```
 
 ### 6️⃣ Create a Pull Request (PR) 🎁
@@ -147,9 +145,11 @@ To keep the codebase clean and consistent, please follow these rules:
 
 | Rule | Description |
 | ---- | ----------- |
-| 💬 **Comments** | Add comments on a **new line** to explain your code. |
-| 🏗️ **Structure** | Follow the **standard structure** for the programming language. |
-| 📂 **Location** | Upload files inside the folder matching the language/platform (e.g., `Java/Hackerrank` for an algorithm implementation in Java). |
+| ✅ **Correctness and readability** | Prefer a clear, correct solution over unnecessary optimization. |
+| 💬 **Comments** | Comment on non-obvious logic; avoid comments that only restate the code. |
+| 🏗️ **Structure** | Follow the conventions of the programming language and keep each solution easy to run or understand. |
+| 📂 **Location** | Put the file in the folder matching its language or platform (see [Repository Structure](#-repository-structure)). |
+| 🔗 **Problem context** | Include the problem name and source; add a link and complexity analysis when available. |
 
 ---
 
